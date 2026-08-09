@@ -1,0 +1,37 @@
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# Maven / Backend / Java
+backend/target/
+.mvn/
+*.class
+*.jar
+*.war
+
+# Environment & Sensitive Files
+*.env
+*.properties.local
+application-local.properties
+
+# IDE & Editor files
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS Files
+.DS_Store
+Thumbs.db
